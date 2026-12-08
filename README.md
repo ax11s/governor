@@ -83,7 +83,7 @@ Even in this ReadMe file (which in about 80% was initially written by Opus 5.5) 
 
 The rest was written by hand.
 
-> **In total, around 59% of the code was written by hand and around 41% by Claude and Qwen** (the functions listed below, approximately 342 of 835 lines of code, not counting empty lines and comments). - yes, this was counter by Claude :)
+> **In total, around 59% of the code was written by hand and around 41% by Claude and Qwen** (the functions listed below, approximately 342 of 835 lines of code, not counting empty lines and comments).
 
 ### Functions written by Claude (Opus 5.5 High) and Qwen3.8 Flash Next (locally hosted - Q3_S, MTP, High)
 
