@@ -1,5 +1,5 @@
 # Governor
-A simple computer control by voice project writte in a 3 days after work :)
+A simple computer control by voice project writte in under 3 days after work :)
 
 
 ## 💭 Thought process for this project (finding what to build)
